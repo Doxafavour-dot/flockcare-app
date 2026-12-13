@@ -30,7 +30,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 .btn.ghost{background:transparent;color:var(--steel);border:1.5px solid var(--steel)}
 /* hero */
 .hero{background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;overflow:hidden}
-.crumb{font-size:13px;opacity:.65;padding-top:18px}
+.crumb{font-size:14px;padding-top:18px;color:rgba(255,255,255,.75)}
 .hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:34px 0 0}
 .hero h1{font-size:44px;line-height:1.1;margin:0 0 14px;letter-spacing:-1px}
 .hero p{font-size:18px;opacity:.85;margin:0 0 26px;max-width:460px}
@@ -144,6 +144,24 @@ footer a{color:#cfe0f5}
  section{padding:52px 0}h2{font-size:27px}
  .qr{display:none}
 }
+
+/* phone fit */
+html,body{overflow-x:hidden}
+.hero .grid>*,.feat>*,.two>*{min-width:0}
+@media (max-width:600px){
+ .official{display:none!important}
+ header.top .wrap{height:58px;gap:8px}
+ .brand{gap:8px;min-width:0}.brand small{display:none}
+ .logo{width:36px;height:36px}.brand b{font-size:17px}
+ .navlink{margin-right:8px!important;font-size:13px!important;white-space:nowrap}
+ header.top .btn{padding:8px 14px;font-size:13px;white-space:nowrap}
+ .hero h1{font-size:30px}.hero p{font-size:16px}
+ .hero .phones{transform:none;margin-bottom:0;padding-bottom:28px;justify-content:center}
+ .hero .phones .phone.small{display:none}
+ .hero .phones .phone{width:min(230px,70vw);height:400px}
+ .stage{max-width:100%;overflow:hidden}
+ .stage .phone{max-width:100%}
+}
 </style>
 </head>
 <body>
@@ -153,11 +171,11 @@ footer a{color:#cfe0f5}
     <div class="logo"><img src="logo.png" alt="" onerror="var p=this.parentNode;this.remove();p.style.background='var(--navy)';p.textContent='F'"></div>
     <div><b>FlockCare</b><small>Intimacy with Christ Ministries</small></div>
   </a>
-  <div style="display:flex;align-items:center"><a class="navlink" href="guide.html">User guide</a><span class="official" style="margin-right:12px"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3zm-1 14l6-6-1.4-1.4L11 13.2 8.4 10.6 7 12l4 4z"/></svg>Official</span><a class="btn sm" href="#download">Download</a></div>
+  <div style="display:flex;align-items:center"><span class="official" style="margin-right:12px"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3zm-1 14l6-6-1.4-1.4L11 13.2 8.4 10.6 7 12l4 4z"/></svg>Official</span><a class="btn sm" href="#download">Download</a></div>
 </div></header>
 
 <div class="hero" id="top"><div class="wrap">
-  <div class="crumb">Home &rsaquo; Leaders' app</div>
+  <div class="crumb"><b style="opacity:1">Home</b> &nbsp;&rsaquo;&nbsp; <a href="guide.html" style="color:#fff;text-decoration:underline">User guide</a></div>
   <div class="grid">
     <div>
       <div class="church"><img src="church-logo.png" alt="Intimacy with Christ Ministries logo"><span>An app of <b>Intimacy with Christ Ministries</b></span></div>
