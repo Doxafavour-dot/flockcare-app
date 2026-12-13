@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Analytics and Strength - FlockCare</title>
+<link rel="icon" type="image/png" href="logo.png">
+<style>
+:root{--bg:#F3F6FA;--surface:#fff;--ink:#0F1B2D;--muted:#64748B;--line:#E1E8F1;--steel:#2F6FAE;--navy:#12294A;--navy2:#0B1B33;--soft:#DCEAF8;--sky:#7DB4EA;--onbtn:#fff;--amber:#9A5A0A;--amberbg:#FDEBD3}
+@media (prefers-color-scheme:dark){:root{--bg:#0C1118;--surface:#151C27;--ink:#E8EDF5;--muted:#94A3B8;--line:#1F2A3A;--steel:#7DB4EA;--navy:#1A3560;--navy2:#0B1626;--soft:#1d2c42;--onbtn:#0B1626;--amber:#F4C078;--amberbg:#2a2218}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:130px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--steel)}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.top{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;max-width:1040px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+.brand img{width:40px;height:40px;border-radius:10px}
+.brand b{font-size:18px;color:var(--steel)}.brand small{display:block;font-size:11.5px;color:var(--muted);margin-top:-3px}
+.btn{display:inline-block;background:var(--steel);color:var(--onbtn);text-decoration:none;font-weight:700;padding:9px 16px;border-radius:12px;font-size:14px}
+.hero{background:linear-gradient(180deg,var(--navy),var(--navy2));color:#fff;padding:40px 0 34px}
+.hero h1{margin:0 0 8px;font-size:34px;letter-spacing:-.6px;line-height:1.15}
+.hero p{margin:0;opacity:.85;max-width:560px}
+.jump{position:sticky;top:62px;z-index:4;background:var(--bg);border-bottom:1px solid var(--line)}
+.jump .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 20px;max-width:1040px;white-space:nowrap}
+.jump a{flex:none;text-decoration:none;font-size:14px;font-weight:600;color:var(--steel);background:var(--soft);padding:7px 14px;border-radius:20px}
+section{padding:46px 0 10px}
+h2{font-size:28px;margin:0 0 6px;letter-spacing:-.4px;line-height:1.2}
+.lead{color:var(--muted);margin:0 0 22px}
+h3{font-size:19px;margin:30px 0 10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:14px 0}
+ol.steps{margin:8px 0 0;padding:0;list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;display:flex;gap:12px;margin-bottom:11px}
+ol.steps li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:var(--soft);color:var(--steel);font-weight:700;font-size:13px;display:grid;place-items:center;margin-top:2px}
+.tip{background:var(--soft);border-radius:14px;padding:12px 16px;font-size:14.5px;margin:14px 0}
+.tip b{color:var(--steel)}
+ul{margin:6px 0;padding-left:20px}li{margin-bottom:5px}
+.row{display:grid;grid-template-columns:1fr 210px;gap:26px;align-items:start}
+.shot{width:210px;border-radius:26px;border:6px solid #0a0f18;box-shadow:0 12px 28px rgba(15,27,45,.25);display:block}
+.cap{font-size:12px;color:var(--muted);text-align:center;margin-top:8px;width:210px}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 10px;border-radius:20px;background:var(--soft);color:var(--steel);vertical-align:middle}
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 0;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:40px 20px}
+@media (max-width:480px){.brand small{display:none}.brand b{font-size:17px}.brand img{width:36px;height:36px}header.top .btn{padding:8px 14px;font-size:13px}}
+@media (max-width:720px){.row{grid-template-columns:1fr}.shot,.cap{margin-left:auto;margin-right:auto}.hero h1{font-size:28px}}
+.good,.watch{border-radius:14px;padding:12px 16px;margin:10px 0;font-size:15px}
+.good{background:#E3F4EC;color:#14583F}.watch{background:var(--amberbg);color:var(--amber)}
+@media (prefers-color-scheme:dark){.good{background:#143328;color:#8fe0bd}}
+.why{border-left:4px solid var(--steel);padding:2px 0 2px 14px;margin:12px 0}
+dl.k{margin:8px 0 0}dl.k dt{font-weight:700;margin-top:12px}dl.k dd{margin:2px 0 0;color:var(--muted)}
+.fig{margin:16px auto 6px;text-align:center}.fig img{width:250px;max-width:100%;border-radius:22px;border:5px solid #0a0f18;box-shadow:0 10px 24px rgba(15,27,45,.22)}.fig p{font-size:12.5px;color:var(--muted);margin:8px 0 0}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="logo.png" alt=""><div><b>FlockCare</b><small>User guide</small></div></a>
+  <a class="btn" href="index.html#download">Download app</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <div style="font-size:14px;margin-bottom:14px;color:rgba(255,255,255,.75)"><a href="index.html" style="color:#fff;font-weight:600">Home</a> &nbsp;&rsaquo;&nbsp; <a href="guide.html" style="color:#fff;font-weight:600">User guide</a> &nbsp;&rsaquo;&nbsp; Analytics and Strength</div>
+  <h1>Analytics and Strength</h1>
+  <p>What the numbers mean, why they matter and how to read them. Numbers do not judge people. They show where care is needed.</p>
+</div></div>
+
+<nav class="jump"><div class="wrap">
+  <a href="#before">Before you read</a>
+  <a href="#analytics">Analytics</a>
+  <a href="#cell">Cell strength</a>
+  <a href="#zone">Zone strength</a>
+  <a href="#use">Using them well</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="before">
+  <h2>Before you read</h2>
+  <p class="lead">Three screens, three questions.</p>
+  <div class="card">
+    <dl class="k">
+      <dt>Analytics: "What has been happening?"</dt><dd>Counts over a period you choose: attendance, new people, who moved up, who was followed up.</dd>
+      <dt>Cell strength: "How healthy is this cell?"</dt><dd>A measured picture of one cell: its leader, how well it holds together and how loyal its people are.</dd>
+      <dt>Zone strength: "How healthy is this zone?"</dt><dd>The same picture for a whole zone, built from its cells.</dd>
+    </dl>
+    <div class="tip"><b>Important:</b> the app only counts what has been recorded. A low number can mean a real problem, or it can mean the records were not filled in. Always ask which one before you act.</div>
+  </div>
+  <div class="card">
+    <h3 style="margin-top:0">The colours</h3>
+    <ul>
+      <li><b>Strong</b> (green): doing well. Keep it up.</li>
+      <li><b>Growing</b> (amber): on the way. Encourage and support.</li>
+      <li><b>Needs help</b> (red): needs care soon.</li>
+      <li><b>Not enough information</b> (grey): too little recorded to judge. This is not a bad sign.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="analytics">
+  <h2>Analytics</h2>
+  <p class="lead">The Analytics tab. It shows a lot, so here it is in the order you scroll through it.</p>
+
+  <div class="why"><b>Why it matters.</b> A church can feel busy and still be losing people. Analytics shows the real movement: who came, who stayed, who moved up a stage, who dropped away and whether leaders are reaching them in time.</div>
+
+  <h3>Set it up first</h3>
+  <div class="card">
+    <dl class="k">
+      <dt>Period</dt><dd>The dates to look at (for example 6 months). Every number below uses this period. Try a short period for recent news and a long one for the bigger picture.</dd>
+      <dt>Gathering</dt><dd>All gatherings together, or one, such as Sunday Service. Use it to compare services.</dd>
+      <dt>Reports and exports</dt><dd>Opens detailed lists you can download.</dd>
+    </dl>
+  </div>
+  <div class="fig"><img src="an1.png" alt="The top of the Analytics tab (sample view)" loading="lazy"><p>The top of the Analytics tab (sample view)</p></div>
+
+  <h3>Growth alerts</h3>
+  <div class="card">
+    <p style="margin-top:0"><b>What it is:</b> reminders when something needs a look. If it says "Nothing to flag right now", nothing is standing out.</p>
+    <p style="margin:0"><b>What it tells you:</b> where to look first. They are reminders only. You decide what to do.</p>
+  </div>
+
+  <h3>Growth in this period</h3>
+  <div class="card">
+    <p style="margin-top:0"><b>What it is:</b> who registered, and who moved up a step, in the chosen dates.</p>
+    <dl class="k">
+      <dt>Registered</dt><dd>Names added to the app in this period. This counts names added, not people who came.</dd>
+      <dt>New souls</dt><dd>People new to the church, for example from outreach or flyers. People who were already in church when added are not counted here.</dd>
+      <dt>Became Potential Member</dt><dd>People who came to church for the first time and were counted as Potential Members.</dd>
+      <dt>Came to church once / twice</dt><dd>Of people who are not yet Members, how many Sundays they have attended in total, including Sundays before they were added to the app. It goes by the level the person is at now, whether they were an old or a new soul.</dd>
+      <dt>Became a Member</dt><dd>People who reached 3 Sundays in total.</dd>
+      <dt>Became a Pair / Pairs who became Shepherds</dt><dd>Growth in leadership: members who started helping, and helpers who took on a group.</dd>
+      <dt>Members now inactive</dt><dd>Members who have stopped coming, shown as "1 of 11 members".</dd>
+    </dl>
+    <div class="good"><b>Good sign:</b> the numbers go down the ladder in a healthy way: many registered, a good share coming once, some twice, then becoming Members.</div>
+    <div class="watch"><b>Watch for:</b> a big Registered number with almost no one coming to church. It means names are being collected, but people are not arriving. Check your follow-up. A rising "Members now inactive" means people are leaving after joining.</div>
+  </div>
+  <div class="fig"><img src="an2.png" alt="Growth numbers and Cell meetings to church" loading="lazy"><p>Growth numbers and Cell meetings to church</p></div>
+
+  <h3>Cell meetings to church</h3>
+  <div class="card">
+    <p style="margin-top:0"><b>What it is:</b> people first met at a cell meeting in this period, and where they are now. It shows whether cell meetings lead people to church.</p>
+    <p style="margin:0"><b>What it tells you:</b> "Still only at cell meetings" means they have not yet come to church. If that is high and "Came to church" is low, invite them and follow up. They are close, but not yet in the church family.</p>
+  </div>
+
+  <h3>New people by month, Attendance by month, Attendance by gathering</h3>
+  <div class="card">
+    <p style="margin-top:0"><b>What it is:</b> charts by month. Blue is present and red is not present. "Present 18% of everyone on the lists" compares those who came with everyone on the cell lists.</p>
+    <p><b>What it tells you:</b> the trend. One month tells you little. A line of several months going up or down tells you much more. Attendance by gathering compares services, for example Sunday Service against the Morning Holy Spirit Service.</p>
+    <div class="watch"><b>Watch for:</b> a low percentage can also mean the lists are too long or contain people who have moved on. Keep the lists honest so the percentages are fair.</div>
+  </div>
+
+  <h3>Why people were absent</h3>
+  <div class="card">
+    <p style="margin-top:0"><b>What it is:</b> the reasons recorded for absences, such as Work, Family matter, Travelling, Unreachable and No reason given.</p>
+    <p style="margin:0"><b>What it tells you:</b> <b>No reason given</b> and <b>Unreachable</b> are the ones to worry about. They mean nobody has spoken to the person. Work and Travelling are usually temporary. Many "No reason given" entries means leaders should ask, and record, the reason.</p>
+  </div>
+  <div class="fig"><img src="an3.png" alt="Attendance by gathering and Why people were absent" loading="lazy"><p>Attendance by gathering and Why people were absent</p></div>
+
+  <h3>Follow-up results</h3>
+  <div class="card">
+    <p style="margin-top:0"><b>What it is:</b> of the follow-ups done in this period, how many people came to church within 2 weeks after. It is split into Calls and Visits, and by cell.</p>
+    <p style="margin:0"><b>What it tells you:</b> whether follow-up works. A higher "Came back" share shows that care brings people back. If it is low, try a different approach, such as a visit instead of a call. A small number of follow-ups can make the percentage jump, so read the counts too.</p>
+  </div>
+  <div class="fig"><img src="an4.png" alt="Follow-up results, Cell splits and Retention" loading="lazy"><p>Follow-up results, Cell splits and Retention</p></div>
+
+  <h3>Cell splits</h3>
+  <div class="card">
+    <p style="margin:0"><b>What it is:</b> cells that grew large and were split in this period. <b>What it tells you:</b> healthy multiplication. A cell that keeps growing without splitting may be too big for one leader to care for.</p>
+  </div>
+
+  <h3>Retention</h3>
+  <div class="card">
+    <p style="margin-top:0"><b>What it is:</b> of people registered in this period, how many are still active after 3, 6 and 12 months (they came in the last 8 weeks and are not inactive). "Not enough time yet" means the people have not been here that long.</p>
+    <p style="margin:0"><b>Why it matters:</b> it answers the most important question: do people stay? Winning people matters, but keeping them matters more. If 3-month retention is weak, the first weeks after someone joins need more care.</p>
+  </div>
+
+  <h3>Speed of conversion</h3>
+  <div class="card">
+    <p style="margin-top:0"><b>What it is:</b> the average number of days for each step, such as Registered to Potential Member, Potential Member to Member, and Registered to joining a department. The number in brackets is how many people.</p>
+    <p style="margin:0"><b>What it tells you:</b> how quickly people move forward. Shorter is usually better. If people take very long to become Members, they may be getting stuck. A small number in brackets means the average is not reliable yet.</p>
+  </div>
+  <div class="fig"><img src="an5.png" alt="Retention and Speed of conversion" loading="lazy"><p>Retention and Speed of conversion</p></div>
+
+  <h3>Who takes part and Follow-ups</h3>
+  <div class="card">
+    <p style="margin-top:0"><b>Who takes part:</b> people who went on an outreach or did a follow-up, shown as Members, Potential Members and Souls, with the most involved person listed. The share of active people taking part shows whether care is shared or left to a few.</p>
+    <p><b>Follow-ups:</b> Created, Waiting, In hand and Done. <b>Waiting</b> means nobody has taken it yet. <b>In hand</b> means someone has taken it and has not finished. <b>Done</b> is finished.</p>
+    <div class="watch"><b>Watch for:</b> a high Waiting number means people are being missed. If the same one or two people do everything, the work depends on them, and they may burn out. Share the work.</div>
+  </div>
+  <div class="fig"><img src="an6.png" alt="Who takes part and Follow-ups" loading="lazy"><p>Who takes part and Follow-ups</p></div>
+
+  <h3>Engagement</h3>
+  <div class="card">
+    <p style="margin:0"><b>What it is:</b> of all active people, how many came at least once in the last 8 weeks. <b>What it tells you:</b> how many of the people on your lists are really in touch with the church. A big gap between "Active people" and "Came in the last 8 weeks" means many are drifting. They need care.</p>
+  </div>
+
+  <h3>Where new people came from</h3>
+  <div class="card">
+    <p style="margin-top:0"><b>What it is:</b> for each way people were reached (Work in Progress, Flyer Distribution, Operation Andrews, Devotional or Program Souls, and so on), how many were registered, how many attended and how many became Members.</p>
+    <p style="margin:0"><b>What it tells you:</b> which outreach works. A source with many names but nobody attending is not working yet. A source with fewer names but many attending is worth more effort.</p>
+  </div>
+  <div class="fig"><img src="an7.png" alt="Where new people came from and Departments" loading="lazy"><p>Where new people came from and Departments</p></div>
+
+  <h3>Departments, Where people live, Who our people are</h3>
+  <div class="card">
+    <p style="margin:0"><b>Departments:</b> how many Potential Members and above serve in at least one department, and how big each department is. Serving helps people belong. <b>Where people live, Gender, Age group, Marital status:</b> a picture of who we are. If most say "Not recorded", the picture is empty. It fills up as leaders record details. Do this so the church can plan well, for example for youth, couples or a new area.</p>
+  </div>
+
+  <h3>Cells compared</h3>
+  <div class="card">
+    <p style="margin:0"><b>What it is:</b> each cell's attendance against everyone on its list, and how many records were finalized on time (for example "3/4 on time"). <b>What it tells you:</b> which cells are doing well and which need help. Late or missing records make a cell look weaker than it is, so check that first.</p>
+  </div>
+</section>
+
+<section id="cell">
+  <h2>Cell strength</h2>
+  <p class="lead">The health of one cell, measured and shown in plain bands.</p>
+  <div class="why"><b>Why it matters.</b> A cell is the main place where people are cared for. Cell strength shows early whether a cell is healthy, before problems become obvious. It also shows which area needs help: the leader, the togetherness of the group, or the people's loyalty.</div>
+
+  <h3>How it is built</h3>
+  <div class="card">
+    <p style="margin-top:0">A strong cell has three things. The app measures signs of each over a period (8 weeks, unless you choose other dates).</p>
+    <dl class="k">
+      <dt>1. The Cell Leader</dt><dd>The leader's own Strength score, out of 10 (see below).</dd>
+      <dt>2. Cohesive force: does the cell hold together?</dt><dd>Members who took part in follow-ups or outreach (this sign counts double); attendance at cell meetings; Shepherds who have a Pair; people who joined more than 3 months ago and still come; and souls moving up a stage. 2 or more moving up is full marks, 1 is half.</dd>
+      <dt>3. Repulsive force: loyalty and honour</dt><dd>Faithful in tithe (latest month with records); members serving in a department; attendance at church-wide gatherings; and few absences without a reason.</dd>
+    </dl>
+    <div class="tip"><b>How a sign is scored:</b> 80% or more is Strong, 50 to 79% is Partly, below 50% is Not yet. Signs with no records are left out, so they do not hurt the cell. A force is <b>Strong</b> at 80% or more, <b>Growing</b> at 50% or more, otherwise <b>Needs help</b>. <b>Overall</b> is the average of the forces that could be measured, and at least two are needed.</div>
+  </div>
+
+  <h3>The Cell Leader's own Strength (out of 10)</h3>
+  <div class="card">
+    <p style="margin-top:0">Each person is looked at on 10 points:</p>
+    <ul>
+      <li><b>Devotion:</b> reads the devotional daily; posts summaries; listens to messages and reads ministry books.</li>
+      <li><b>Gathering:</b> morning devotion; Sunday service; midweek service.</li>
+      <li><b>Spirit:</b> walks personally with the Holy Spirit (rated monthly by the leader).</li>
+      <li><b>Stewardship:</b> gives tithe and meets obligations (recorded by Finance).</li>
+      <li><b>Service:</b> disciples others (rated monthly); serves in a department.</li>
+    </ul>
+    <p style="margin:0;color:var(--muted)"><b>Strong</b> is 8 or more, <b>Growing</b> is 5 up to 8, <b>Needs help</b> is below 5. If fewer than 5 points could be measured, it shows Not enough information.</p>
+  </div>
+
+  <h3>The Zonal Pastor's or Admin's rating</h3>
+  <div class="card">
+    <p style="margin:0">Besides the measured numbers, the Zonal Pastor or Admin can give their own rating (Strong, Growing or Needs help) for the same three points, with a note. It is saved with the date, so you can see how the cell changes over time. The measured numbers show what the records say. The rating adds what the pastor knows from being there.</p>
+  </div>
+
+  <h3>How to read it</h3>
+  <div class="card">
+    <dl class="k">
+      <dt>Leader strong, cohesive weak</dt><dd>A good leader, but the group is not holding together. Look at participation: are people being given something to do? Are Shepherds paired?</dd>
+      <dt>Cohesive strong, repulsive weak</dt><dd>People love being together, but are not yet giving, serving or joining church-wide gatherings. They need discipleship and invitation into service.</dd>
+      <dt>Leader weak, others fine</dt><dd>The cell is held up by its people. Care for the leader. Encourage them and help them grow.</dd>
+      <dt>Everything "Not enough information"</dt><dd>Records are missing. Start with attendance, follow-ups and the monthly ratings.</dd>
+      <dt>The Pastor's rating differs from the measured one</dt><dd>A good reason to talk. One of you may know something the records do not show.</dd>
+    </dl>
+    <div class="good"><b>Good sign:</b> the band rises over several ratings, and all three forces are Growing or Strong.</div>
+    <div class="watch"><b>Watch for:</b> Needs help in the same area for several periods in a row. It is not a one-time dip. It needs a plan.</div>
+  </div>
+</section>
+
+<section id="zone">
+  <h2>Zone strength</h2>
+  <p class="lead">The health of a whole zone, built from the cells inside it.</p>
+  <div class="why"><b>Why it matters.</b> The Zonal Pastor and Admin cannot watch every cell closely. Zone strength shows which zones are healthy and which need support, so help goes where it is needed most.</div>
+
+  <h3>How it is built</h3>
+  <div class="card">
+    <ul>
+      <li><b>Cohesive and repulsive force:</b> the average of the scores of the zone's cells.</li>
+      <li><b>Overall:</b> the average of the cells' overall scores.</li>
+      <li><b>The Zonal Pastor:</b> shown with his own Strength score, and whether he has rated his cells in the last 4 weeks.</li>
+      <li><b>The Admin's rating:</b> only the Admin rates a zone. The Zonal Pastor can read it but cannot rate himself. Ratings are kept as a history.</li>
+    </ul>
+  </div>
+
+  <h3>How to read it</h3>
+  <div class="card">
+    <dl class="k">
+      <dt>Zone weak because one or two cells are very weak</dt><dd>Give those cells attention first. Open the zone and look at the cells inside it.</dd>
+      <dt>All cells in the zone are middling</dt><dd>Look at the Zonal Pastor. Is he rating cells and visiting? A zone often follows the care it receives.</dd>
+      <dt>Zonal Pastor has not rated his cells in 4 weeks</dt><dd>Cells are not being watched closely. Encourage regular ratings.</dd>
+      <dt>Zone looks "Not enough information"</dt><dd>Its cells are not taking attendance or recording follow-ups. The zone shows less, not more.</dd>
+    </dl>
+    <div class="tip"><b>Compare fairly:</b> a zone with few or new cells can swing a lot. Look at the cells before you judge the zone.</div>
+  </div>
+</section>
+
+<section id="use">
+  <h2>Using them well</h2>
+  <div class="card">
+    <ul>
+      <li><b>Look at trends, not one number.</b> Compare this period with the one before.</li>
+      <li><b>Check the records first.</b> A weak number may mean missing records, not a weak cell.</li>
+      <li><b>Use the numbers to care, not to shame.</b> They show where to go and who to help.</li>
+      <li><b>Start with the smallest fix.</b> A call, a visit, a conversation with a leader.</li>
+      <li><b>Keep it private.</b> These numbers are for leaders only.</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer>FlockCare &middot; Intimacy with Christ Ministries<br><a href="index.html">Home</a> &middot; <a href="guide.html">User guide</a></footer>
+</body>
+</html>
