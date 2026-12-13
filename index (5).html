@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>FlockCare: the leaders' app</title>
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<meta name="description" content="FlockCare is the leaders-only shepherding app of Intimacy with Christ Ministries.">
+<style>
+:root{--bg:#F3F6FA;--surface:#fff;--ink:#0F1B2D;--muted:#64748B;--line:#E1E8F1;--steel:#2F6FAE;--navy:#12294A;--navy2:#0B1B33;--soft:#DCEAF8;--sky:#7DB4EA;--onbtn:#fff;--amber:#9A5A0A;--amberbg:#FDEBD3;--good:#1C7A4A}
+@media (prefers-color-scheme:dark){:root{--bg:#0C1118;--surface:#151C27;--ink:#E8EDF5;--muted:#94A3B8;--line:#1F2A3A;--steel:#7DB4EA;--navy:#1A3560;--navy2:#0B1626;--soft:#1d2c42;--onbtn:#0B1626;--amber:#F4C078;--amberbg:#2a2218;--good:#3FB08A}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+/* header */
+header.top{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo{width:42px;height:42px;border-radius:10px;background:transparent;display:grid;place-items:center;font-weight:800;font-size:19px;color:#fff;overflow:hidden}
+.logo img{width:100%;height:100%;object-fit:cover}
+.brand b{font-size:18px;color:var(--steel);letter-spacing:-.2px}
+.brand small{display:block;font-size:11.5px;color:var(--muted);margin-top:-3px}
+@media (max-width:520px){.official{display:none}}
+.btn{display:inline-block;background:var(--steel);color:var(--onbtn);text-decoration:none;font-weight:700;padding:13px 24px;border-radius:12px;font-size:16px;border:0;cursor:pointer}
+.btn.sm{padding:9px 16px;font-size:14px}
+.btn.ghost{background:transparent;color:var(--steel);border:1.5px solid var(--steel)}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;overflow:hidden}
+.crumb{font-size:13px;opacity:.65;padding-top:18px}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:34px 0 0}
+.hero h1{font-size:44px;line-height:1.1;margin:0 0 14px;letter-spacing:-1px}
+.hero p{font-size:18px;opacity:.85;margin:0 0 26px;max-width:460px}
+.hero .btn{background:var(--sky);color:#0B1626}
+.hero .note{margin-top:12px;font-size:13px;opacity:.65}
+.hero .phones{display:flex;justify-content:center;align-items:flex-end;gap:0;margin-bottom:-60px}
+/* phone mockup */
+.phone{width:210px;height:430px;background:var(--bg);border:7px solid #0a0f18;border-radius:34px;position:relative;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35);flex:none;color:var(--ink)}
+.phone.small{transform:scale(.88);margin-left:-18px;margin-bottom:0}
+.phone .bar{height:34px;display:flex;align-items:center;gap:6px;padding:8px 12px 0}
+.phone .bar i{width:20px;height:20px;border-radius:6px;background:var(--navy);display:block}
+.phone .bar span{font-weight:800;font-size:12px;color:var(--steel)}
+.phone .body{padding:8px 11px}
+.mhero{background:#12294A;color:#fff;border-radius:13px;padding:11px 12px}
+.mhero .k{font-size:7.5px;letter-spacing:1px;opacity:.7}
+.mhero .n{font-size:27px;font-weight:700;line-height:1.1;margin:3px 0}
+.mhero .r{display:flex;gap:12px;font-size:8px;opacity:.85;border-top:1px solid rgba(255,255,255,.2);padding-top:6px;margin-top:5px}
+.mrow{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:7px 9px;margin-top:7px;font-size:9.5px}
+.mrow .av{width:20px;height:20px;border-radius:50%;background:var(--soft);color:var(--steel);font-weight:700;font-size:8px;display:grid;place-items:center;flex:none}
+.mrow .tag{margin-left:auto;font-size:7.5px;padding:2px 6px;border-radius:20px;background:var(--soft);color:var(--steel);font-weight:700}
+.mrow .tag.a{background:var(--amberbg);color:var(--amber)}
+.mrow .tag.g{background:#dff3ea;color:var(--good)}
+.mtabs{position:absolute;left:0;right:0;bottom:0;height:40px;background:var(--surface);border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:center}
+.mtabs i{width:16px;height:16px;border-radius:5px;background:var(--line);display:block}
+.mtabs i.on{background:var(--steel)}
+.mbig{font-size:9px;color:var(--muted);margin:10px 2px 0;font-weight:700;letter-spacing:.4px}
+.bar2{height:7px;border-radius:4px;background:var(--line);margin-top:5px;overflow:hidden}
+.bar2 b{display:block;height:100%;background:var(--steel)}
+.demo{font-size:11px;color:var(--muted);text-align:center;margin-top:10px}
+/* sections */
+section{padding:72px 0}
+h2{font-size:32px;line-height:1.2;margin:0 0 12px;letter-spacing:-.5px}
+.sub{color:var(--muted);margin:0 0 34px;max-width:560px}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-bottom:56px}
+.feat.rev .txt{order:2}
+.feat h3{font-size:24px;margin:0 0 10px;letter-spacing:-.3px}
+.feat p{color:var(--muted);margin:0 0 12px}
+.feat ul{margin:0;padding-left:20px;color:var(--muted)}
+.stage{background:var(--soft);border-radius:24px;padding:30px 0;display:flex;justify-content:center}
+.stage .phone{box-shadow:0 10px 26px rgba(15,27,45,.25)}
+/* download */
+.dl{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dl .box{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;max-width:760px;margin:0 auto}
+.qr{width:190px;height:190px;border-radius:16px;border:1px solid var(--line);padding:10px;background:#fff}
+.qr img{width:100%;height:100%;display:block}
+.cap{text-align:center;font-size:13px;color:var(--muted);margin-top:8px}
+.badge{display:inline-flex;align-items:center;gap:10px;background:#0a0f18;color:#fff;text-decoration:none;border-radius:12px;padding:10px 18px;margin-top:14px}
+.badge small{display:block;font-size:10px;opacity:.7;line-height:1}
+.badge b{font-size:17px;line-height:1.2}
+.badge svg{width:24px;height:24px}
+/* two ways + steps */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px}
+.card h3{margin:0 0 8px;font-size:20px}
+.card p{margin:0;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step .n{width:38px;height:38px;border-radius:50%;background:var(--steel);color:var(--onbtn);font-weight:800;display:grid;place-items:center;margin-bottom:12px}
+.step h3{margin:0 0 6px;font-size:19px}
+.step p{margin:0;color:var(--muted)}
+/* faq */
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--steel);font-size:22px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin:10px 0 0;color:var(--muted)}
+/* cta + footer */
+.cta{background:var(--navy);color:#fff;text-align:center;padding:64px 0}
+.cta h2{color:#fff}
+.cta .btn{background:var(--sky);color:#0B1626;margin-top:8px}
+footer{background:var(--navy2);color:#9fb0c8;padding:34px 0;font-size:14px;text-align:center}
+footer b{color:#fff}
+
+.church{display:flex;align-items:center;gap:10px;margin:0 0 18px;font-size:13.5px;opacity:.9}
+.church img{width:62px;height:62px;border-radius:50%;background:#fff;flex:none}
+.official{display:inline-flex;align-items:center;gap:6px;background:var(--soft);color:var(--steel);font-size:12px;font-weight:700;padding:4px 10px;border-radius:20px;margin-left:10px}
+.official svg{width:13px;height:13px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.chip{font-size:12.5px;padding:5px 11px;border-radius:20px;background:rgba(255,255,255,.12);color:#fff}
+.dl .chip{background:var(--soft);color:var(--steel);font-weight:600}
+.phone .real{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;z-index:3}
+.safe{display:flex;gap:12px;align-items:flex-start;background:var(--soft);border-radius:14px;padding:14px 16px;margin-top:20px;font-size:14px;color:var(--ink)}
+.safe svg{width:22px;height:22px;flex:none;color:var(--steel);margin-top:2px}
+.help{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.help .card h3{display:flex;gap:8px;align-items:center}
+.help ol{margin:8px 0 0;padding-left:20px;color:var(--muted)}
+.help li{margin-bottom:6px}
+.news{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.news li:last-child{border-bottom:0}
+.news time{color:var(--muted);font-size:13px;font-weight:600}
+.news b{display:block;margin-bottom:2px}
+.news span{color:var(--muted);font-size:14.5px}
+.reqs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.req{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
+.req small{display:block;color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.4px;text-transform:uppercase}
+.req b{display:block;margin-top:4px;font-size:15px}
+.legal h3{margin:22px 0 6px;font-size:18px}
+.legal p,.legal li{color:var(--muted);font-size:15px}
+.legal ul{padding-left:20px}
+.draftnote{font-size:12.5px;color:var(--muted);margin-top:18px}
+footer a{color:#cfe0f5}
+@media (max-width:820px){
+ .help,.reqs{grid-template-columns:1fr}.reqs{grid-template-columns:1fr 1fr}
+ .news li{grid-template-columns:1fr;gap:2px}
+ .hero .grid,.feat,.two,.steps,.dl .box{grid-template-columns:1fr}
+ .hero h1{font-size:34px}.feat.rev .txt{order:0}
+ .hero .phones{margin-bottom:-60px}
+ .dl .box{text-align:center;justify-items:center}
+ section{padding:52px 0}h2{font-size:27px}
+ .qr{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top">
+    <div class="logo"><img src="logo.png" alt="" onerror="var p=this.parentNode;this.remove();p.style.background='var(--navy)';p.textContent='F'"></div>
+    <div><b>FlockCare</b><small>Intimacy with Christ Ministries</small></div>
+  </a>
+  <div style="display:flex;align-items:center"><span class="official" style="margin-right:12px"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3zm-1 14l6-6-1.4-1.4L11 13.2 8.4 10.6 7 12l4 4z"/></svg>Official</span><a class="btn sm" href="#download">Download</a></div>
+</div></header>
+
+<div class="hero" id="top"><div class="wrap">
+  <div class="crumb">Home &rsaquo; Leaders' app</div>
+  <div class="grid">
+    <div>
+      <div class="church"><img src="church-logo.png" alt="Intimacy with Christ Ministries logo"><span>An app of <b>Intimacy with Christ Ministries</b></span></div>
+      <h1>Care for every soul, right from your phone</h1>
+      <p>FlockCare helps our church leaders take attendance, follow up on every person and see how each cell is growing.</p>
+      <a class="btn" href="#download">Download app</a>
+      <div class="chips"><span class="chip">Version <span data-v="version">1.0</span></span><span class="chip"><span data-v="size">66 MB</span></span><span class="chip"><span data-v="android">Android 6 or newer</span></span></div>
+      <div class="note">Free &middot; For church leaders only</div>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <div class="phone">
+        <div class="bar"><i></i><span>FlockCare</span></div>
+        <div class="body">
+          <div class="mhero"><div class="k">YOUR CELL · LAST SUNDAY</div><div class="n">86%</div><div style="font-size:8.5px;opacity:.8">attendance on 6 Dec</div>
+            <div class="r"><span>12 Present</span><span>2 Absent</span><span>14 Confirmed</span></div></div>
+          <div class="mbig">NEEDS YOUR CARE</div>
+          <div class="mrow"><div class="av">AM</div>Ama M.<span class="tag a">Follow up</span></div>
+          <div class="mrow"><div class="av">KO</div>Kofi O.<span class="tag">Reply</span></div>
+          <div class="mrow"><div class="av">EB</div>Esther B.<span class="tag g">Done</span></div>
+        </div>
+        <div class="mtabs"><i class="on"></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="phone small">
+        <div class="bar"><i></i><span>Attendance</span></div>
+        <div class="body">
+          <div class="mrow"><div class="av">AM</div>Ama M.<span class="tag g">Present</span></div>
+          <div class="mrow"><div class="av">KO</div>Kofi O.<span class="tag g">Present</span></div>
+          <div class="mrow"><div class="av">EB</div>Esther B.<span class="tag a">Absent</span></div>
+          <div class="mrow"><div class="av">YA</div>Yaw A.<span class="tag g">Present</span></div>
+          <div class="mrow"><div class="av">NS</div>Naa S.<span class="tag g">Present</span></div>
+        </div>
+        <div class="mtabs"><i></i><i class="on"></i><i></i><i></i></div>
+      </div>
+    </div>
+  </div>
+</div></div>
+
+<section style="padding-top:110px"><div class="wrap">
+  <h2>Everything you need to shepherd well</h2>
+  <p class="sub">One simple app for the whole leadership team, from the Cell Leader to the Admin.</p>
+
+  <div class="feat">
+    <div class="txt">
+      <h3>Take attendance in seconds</h3>
+      <p>Confirm who is coming, then tick who came. It works even when the network is poor, and sends itself when you are back online.</p>
+      <ul><li>Confirmed lists for each Sunday</li><li>Reasons for absence recorded</li><li>Follow-ups for anyone who missed</li></ul>
+    </div>
+    <div class="stage"><div class="phone"><img class="real" src="attendance.png" alt="Attendance screen" onerror="this.remove()">
+      <div class="bar"><i></i><span>Attendance</span></div>
+      <div class="body">
+        <div class="mrow"><div class="av">AM</div>Ama M.<span class="tag g">Present</span></div>
+        <div class="mrow"><div class="av">KO</div>Kofi O.<span class="tag g">Present</span></div>
+        <div class="mrow"><div class="av">EB</div>Esther B.<span class="tag a">Absent</span></div>
+        <div class="mrow"><div class="av">YA</div>Yaw A.<span class="tag g">Present</span></div>
+      </div><div class="mtabs"><i></i><i class="on"></i><i></i><i></i></div></div></div>
+  </div>
+
+  <div class="feat rev">
+    <div class="txt">
+      <h3>Walk with each soul</h3>
+      <p>See where every person is on the journey, from a new soul to a Potential Member, a Member and a leader. Know who is due to move up.</p>
+      <ul><li>Pipeline by zone and cell</li><li>Shepherds and Pairs for every member</li><li>Birthdays and anniversaries to celebrate</li></ul>
+    </div>
+    <div class="stage"><div class="phone"><img class="real" src="pipeline.png" alt="Pipeline screen" onerror="this.remove()">
+      <div class="bar"><i></i><span>Pipeline</span></div>
+      <div class="body">
+        <div class="mrow"><div class="av">AM</div>Ama M.<span class="tag">Member</span></div>
+        <div class="mrow"><div class="av">KO</div>Kofi O.<span class="tag a">Potential</span></div>
+        <div class="mrow"><div class="av">EB</div>Esther B.<span class="tag">Pair</span></div>
+        <div class="mrow"><div class="av">YA</div>Yaw A.<span class="tag">Shepherd</span></div>
+      </div><div class="mtabs"><i></i><i></i><i class="on"></i><i></i></div></div></div>
+  </div>
+
+  <div class="feat">
+    <div class="txt">
+      <h3>See how the church is growing</h3>
+      <p>Clear pictures of attendance, new souls, and the strength of every cell, so leaders can pray, plan and support where it matters.</p>
+      <ul><li>Cell and zone strength</li><li>Growth and conversion over time</li><li>Gentle alerts, never pressure</li></ul>
+    </div>
+    <div class="stage"><div class="phone"><img class="real" src="strength.png" alt="Strength screen" onerror="this.remove()">
+      <div class="bar"><i></i><span>Strength</span></div>
+      <div class="body">
+        <div class="mbig">CELLS BY STRENGTH</div>
+        <div class="bar2"><b style="width:70%"></b></div>
+        <div class="mbig">ATTENDANCE</div>
+        <div class="bar2"><b style="width:86%"></b></div>
+        <div class="mbig">NEW SOULS</div>
+        <div class="bar2"><b style="width:40%"></b></div>
+        <div class="mbig">MEMBERS SERVING</div>
+        <div class="bar2"><b style="width:58%"></b></div>
+      </div><div class="mtabs"><i></i><i></i><i></i><i class="on"></i></div></div></div>
+  </div>
+  <div class="demo">Screens shown use sample names and figures, never real people.</div>
+</div></section>
+
+<section class="dl" id="download"><div class="wrap">
+  <div class="box">
+    <div><div class="qr"><img src="qr.svg" alt="QR code to open this page"></div><div class="cap">Scan to open on your phone</div></div>
+    <div>
+      <h2>Get FlockCare on Android</h2>
+      <p class="sub" style="margin-bottom:6px">Download the app file, open it, and install. It takes about a minute.</p>
+      <a class="btn" href="https://github.com/Doxafavour-dot/flockcare-app/releases/latest/download/FlockCare.apk" download>Download app</a><br>
+      <a class="badge" href="https://github.com/Doxafavour-dot/flockcare-app/releases/latest/download/FlockCare.apk" download>
+        <svg viewBox="0 0 24 24" fill="#7DB4EA"><path d="M17.6 9.5l1.7-3a.4.4 0 00-.7-.4l-1.7 3a10 10 0 00-8.2 0l-1.7-3a.4.4 0 00-.7.4l1.7 3A9 9 0 003 17h18a9 9 0 00-3.4-7.5zM8.5 14.5a1 1 0 110-2 1 1 0 010 2zm7 0a1 1 0 110-2 1 1 0 010 2z"/></svg>
+        <span><small>DOWNLOAD FOR</small><b>Android</b></span>
+      </a>
+      <div class="chips"><span class="chip">Version <span data-v="version">1.0</span></span><span class="chip">Updated <span data-v="date">12 Dec 2026</span></span><span class="chip"><span data-v="size">66 MB</span></span><span class="chip"><span data-v="android">Android 6 or newer</span></span></div>
+      <p class="muted" style="font-size:13px;color:var(--muted);margin:12px 0 0">iPhone version is not available yet.</p>
+    </div>
+  </div>
+  <div class="box" style="display:block;max-width:760px;margin-top:0">
+    <div class="safe"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3zm-1 14l6-6-1.4-1.4L11 13.2 8.4 10.6 7 12l4 4z"/></svg><div><b>This is the only official place to get FlockCare.</b> Never install it from anywhere else, and never share the file or your password with anyone outside the leadership team.</div></div>
+    <details style="margin-top:14px" id="protect"><summary>My phone shows a security warning (Play Protect)</summary>
+      <p>FlockCare is not on the Play Store, so your phone may show a message such as "App blocked" or "Unsafe app". It is safe to continue if you got the file from this page.</p>
+      <ol style="color:var(--muted);margin:8px 0 0;padding-left:20px">
+        <li>Tap <b>More details</b> (or <b>Details</b>).</li>
+        <li>Tap <b>Install anyway</b>.</li>
+        <li>If asked, allow installs from your browser: tap <b>Settings</b>, switch on <b>Allow from this source</b>, then go back and tap <b>Install</b>.</li>
+        <li>If Play Protect asks to scan the app, you can choose <b>Scan</b> or <b>Don't send</b>. Either way the app installs.</li>
+      </ol>
+    </details>
+  </div>
+</div></section>
+
+<section style="padding-bottom:0"><div class="wrap">
+  <h2>What you need</h2>
+  <p class="sub">FlockCare is light and works on most Android phones.</p>
+  <div class="reqs">
+    <div class="req"><small>Phone</small><b data-v="android">Android 6 or newer</b></div>
+    <div class="req"><small>Space</small><b>About <span data-v="size">66 MB</span> free</b></div>
+    <div class="req"><small>Internet</small><b>Needed to sign in. Attendance can be taken offline and sends later.</b></div>
+    <div class="req"><small>Cost</small><b>Free</b></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Made for the whole leadership team</h2>
+  <p class="sub">Each leader sees what they need, and nothing more.</p>
+  <div class="two">
+    <div class="card"><h3>Cell Leaders, Shepherds and Pairs</h3><p>Take attendance, follow up on souls, keep records and watch your cell grow.</p></div>
+    <div class="card"><h3>Pastors, Admin, Finance and Department Heads</h3><p>Oversee zones and cells, confirm payments, run departments and see the whole picture.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <h2>Get started in three steps</h2>
+  <p class="sub">No sign-up page: your leader creates your login for you.</p>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h3>Download</h3><p>Tap Download app and save the FlockCare file on your Android phone.</p></div>
+    <div class="step"><div class="n">2</div><h3>Install</h3><p>Open the file. If your phone asks, allow installs from your browser, then tap Install.</p></div>
+    <div class="step"><div class="n">3</div><h3>Sign in</h3><p>Use the email and temporary password from your Cell Leader or the Admin, then choose your own password.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap" style="max-width:760px">
+  <h2>Questions</h2>
+  <p class="sub">Quick answers for new leaders.</p>
+  <details><summary>Who can use FlockCare?</summary><p>Only church leaders: Cell Leaders, Shepherds, Pairs, Zonal Pastors, Department Heads, Finance and the Admin. Members and visitors cannot sign in.</p></details>
+  <details><summary>I do not have a login. What do I do?</summary><p>Ask your Cell Leader or the church Admin. They create your login and give you a temporary password. You choose your own password the first time you sign in.</p></details>
+  <details><summary>My phone says it cannot install the app.</summary><p>This is normal for apps that do not come from the Play Store. Tap Settings when your phone asks, allow installs from your browser, go back, and tap Install.</p></details>
+  <details><summary>How do I update to a newer version?</summary><p>Come back to this page, download the app again and install it over the old one. You stay signed in and nothing is lost.</p></details>
+  <details><summary>Is the information about our people safe?</summary><p>Only signed-in leaders can see people, and each leader sees only the cells they are responsible for. Please never share your password.</p></details>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap" style="max-width:760px">
+  <h2>What's new</h2>
+  <p class="sub">Every update, newest first. Download again to get the latest.</p>
+  <ul class="news" id="news">
+    <li><time>12 Dec 2026</time><div><b>Alerts bell shows a number</b><span>A number on the bell tells you how many things need your attention. Finance and Admin alerts are included.</span></div></li>
+    <li><time>12 Dec 2026</time><div><b>Potential Members: date and Sundays attended</b><span>When adding a Potential Member you record the day they began and how many Sundays they have attended, so becoming a Member is counted correctly.</span></div></li>
+    <li><time>12 Dec 2026</time><div><b>New souls and clearer growth numbers</b><span>New souls are counted separately from names added to the app, and people already in church no longer appear as first-time visitors.</span></div></li>
+    <li><time>11 Dec 2026</time><div><b>Strength tab and Department Heads</b><span>A new Strength tab for the Admin, and a new Department Head role with its own screens.</span></div></li>
+  </ul>
+</div></section>
+
+<section style="padding-top:0" id="help"><div class="wrap">
+  <h2>Need help?</h2>
+  <p class="sub">We are happy to help you get started.</p>
+  <div class="help">
+    <div class="card"><h3>Talk to us</h3><p>Email the church office and we will reply as soon as we can.</p>
+      <p style="margin-top:12px"><a class="btn sm" id="mail" href="mailto:intimacywithchristministries@gmail.com?subject=FlockCare%20help">Email us</a>
+      <a class="btn sm ghost" id="wa" href="#" style="display:none;margin-left:8px">WhatsApp</a></p></div>
+    <div class="card"><h3>Not a leader yet?</h3><p>You cannot sign up on your own. After installing, open the app and choose <b>Request access</b>. The Admin reviews every request and creates your login. Or ask your Cell Leader.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0" id="privacy"><div class="wrap legal" style="max-width:760px">
+  <h2>Privacy and terms</h2>
+  <p class="sub">The short, plain version.</p>
+  <h3>What FlockCare keeps</h3>
+  <p>The names and phone numbers of our people, which cell they belong to, who came to church, and notes from follow-ups. A leader may also add a birthday or the area a person lives in.</p>
+  <h3>Who can see it</h3>
+  <ul><li>Only leaders who have been given a login.</li><li>Each leader sees only the people they look after. The Admin and pastors see more because they oversee more.</li><li>It is never sold or shared with anyone outside the church.</li></ul>
+  <h3>What leaders promise</h3>
+  <ul><li>Keep what you see in FlockCare private. Do not share people's details outside the leadership team.</li><li>Use it only to care for people.</li><li>Keep your password to yourself.</li></ul>
+  <h3>Questions or corrections</h3>
+  <p>If you want your details changed or removed, write to the church office at the email above.</p>
+  <div class="draftnote">Last updated 12 Dec 2026.</div>
+</div></section>
+
+<div class="cta"><div class="wrap">
+  <h2>Ready to shepherd with FlockCare?</h2>
+  <p style="opacity:.8;margin:0 0 10px">Join your fellow leaders and care for every soul.</p>
+  <a class="btn" href="#download">Download app</a>
+</div></div>
+
+<footer><div class="wrap"><img src="church-logo.png" alt="" style="width:54px;height:54px;border-radius:50%;background:#fff;margin-bottom:10px"><br><b>FlockCare</b> &middot; Intimacy with Christ Ministries<br><a href="#help">Help</a> &middot; <a href="#privacy">Privacy and terms</a> &middot; <a href="#protect">Security warning</a><br>For church leaders only. Please do not share this page publicly.</div></footer>
+<script>
+/* EDIT THESE EACH TIME YOU PUBLISH A NEW APP VERSION */
+var FC = {
+  version: "1.0",
+  date: "12 Dec 2026",
+  size: "66 MB",
+  android: "Android 6 or newer",
+  whatsapp: ""   /* e.g. "233241234567" (no + or spaces). Leave empty to hide the button. */
+};
+document.querySelectorAll("[data-v]").forEach(function(e){var v=FC[e.getAttribute("data-v")];if(v)e.textContent=v;});
+if(FC.whatsapp){var w=document.getElementById("wa");w.href="https://wa.me/"+FC.whatsapp;w.style.display="inline-block";}
+</script>
+</body>
+</html>
