@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <title>FlockCare: the leaders' app</title>
-<meta name="description" content="FlockCare is the leaders-only shepherding app of Intimacy with Christ Church.">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<meta name="description" content="FlockCare is the leaders-only shepherding app of Intimacy with Christ Ministries.">
 <style>
 :root{--bg:#F3F6FA;--surface:#fff;--ink:#0F1B2D;--muted:#64748B;--line:#E1E8F1;--steel:#2F6FAE;--navy:#12294A;--navy2:#0B1B33;--soft:#DCEAF8;--sky:#7DB4EA;--onbtn:#fff;--amber:#9A5A0A;--amberbg:#FDEBD3;--good:#1C7A4A}
 @media (prefers-color-scheme:dark){:root{--bg:#0C1118;--surface:#151C27;--ink:#E8EDF5;--muted:#94A3B8;--line:#1F2A3A;--steel:#7DB4EA;--navy:#1A3560;--navy2:#0B1626;--soft:#1d2c42;--onbtn:#0B1626;--amber:#F4C078;--amberbg:#2a2218;--good:#3FB08A}}
@@ -18,7 +20,7 @@ a{color:inherit}
 header.top{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.logo{width:38px;height:38px;border-radius:10px;background:var(--navy);display:grid;place-items:center;font-weight:800;font-size:19px;color:#fff;overflow:hidden}
+.logo{width:42px;height:42px;border-radius:10px;background:transparent;display:grid;place-items:center;font-weight:800;font-size:19px;color:#fff;overflow:hidden}
 .logo img{width:100%;height:100%;object-fit:cover}
 .brand b{font-size:18px;color:var(--steel);letter-spacing:-.2px}
 .brand small{display:block;font-size:11.5px;color:var(--muted);margin-top:-3px}
@@ -101,6 +103,8 @@ details p{margin:10px 0 0;color:var(--muted)}
 footer{background:var(--navy2);color:#9fb0c8;padding:34px 0;font-size:14px;text-align:center}
 footer b{color:#fff}
 
+.church{display:flex;align-items:center;gap:10px;margin:0 0 18px;font-size:13.5px;opacity:.9}
+.church img{width:62px;height:62px;border-radius:50%;background:#fff;flex:none}
 .official{display:inline-flex;align-items:center;gap:6px;background:var(--soft);color:var(--steel);font-size:12px;font-weight:700;padding:4px 10px;border-radius:20px;margin-left:10px}
 .official svg{width:13px;height:13px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
@@ -144,8 +148,8 @@ footer a{color:#cfe0f5}
 
 <header class="top"><div class="wrap">
   <a class="brand" href="#top">
-    <div class="logo"><img src="logo.png" alt="" onerror="var p=this.parentNode;this.remove();p.textContent='F'"></div>
-    <div><b>FlockCare</b><small>Intimacy with Christ Church</small></div>
+    <div class="logo"><img src="logo.png" alt="" onerror="var p=this.parentNode;this.remove();p.style.background='var(--navy)';p.textContent='F'"></div>
+    <div><b>FlockCare</b><small>Intimacy with Christ Ministries</small></div>
   </a>
   <div style="display:flex;align-items:center"><span class="official" style="margin-right:12px"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3zm-1 14l6-6-1.4-1.4L11 13.2 8.4 10.6 7 12l4 4z"/></svg>Official</span><a class="btn sm" href="#download">Download</a></div>
 </div></header>
@@ -154,6 +158,7 @@ footer a{color:#cfe0f5}
   <div class="crumb">Home &rsaquo; Leaders' app</div>
   <div class="grid">
     <div>
+      <div class="church"><img src="church-logo.png" alt="Intimacy with Christ Ministries logo"><span>An app of <b>Intimacy with Christ Ministries</b></span></div>
       <h1>Care for every soul, right from your phone</h1>
       <p>FlockCare helps our church leaders take attendance, follow up on every person and see how each cell is growing.</p>
       <a class="btn" href="#download">Download app</a>
@@ -357,7 +362,7 @@ footer a{color:#cfe0f5}
   <a class="btn" href="#download">Download app</a>
 </div></div>
 
-<footer><div class="wrap"><b>FlockCare</b> &middot; Intimacy with Christ Church<br><a href="#help">Help</a> &middot; <a href="#privacy">Privacy and terms</a> &middot; <a href="#protect">Security warning</a><br>For church leaders only. Please do not share this page publicly.</div></footer>
+<footer><div class="wrap"><img src="church-logo.png" alt="" style="width:54px;height:54px;border-radius:50%;background:#fff;margin-bottom:10px"><br><b>FlockCare</b> &middot; Intimacy with Christ Ministries<br><a href="#help">Help</a> &middot; <a href="#privacy">Privacy and terms</a> &middot; <a href="#protect">Security warning</a><br>For church leaders only. Please do not share this page publicly.</div></footer>
 <script>
 /* EDIT THESE EACH TIME YOU PUBLISH A NEW APP VERSION */
 var FC = {
